@@ -1,0 +1,1 @@
+"""Motor principal da aplicação."""

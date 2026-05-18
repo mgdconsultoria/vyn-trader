@@ -1,0 +1,1 @@
+"""Integração Ollama local."""

@@ -1,0 +1,1 @@
+"""Execução paper e real."""
